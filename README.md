@@ -1,4 +1,4 @@
-# Easy Portfolio — KAVIPRIYA
+# Portfolio — KAVIPRIYA
 
 
 This is a lightweight single-page portfolio template. Customize `index.html` with your information and projects, then push to GitHub.
